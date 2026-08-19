@@ -1,4 +1,5 @@
 # quickserve ⚡
+![CI](https://github.com/realMNohgee/quickserve/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Instant HTTP file server. One command to share any directory.** Zero dependencies, pure Python stdlib.
 
